@@ -1,0 +1,29 @@
+/* .presence-default {} */
+
+.presence-open {
+    animation: animate-in 2s linear forwards;
+    animation-duration: 2s;
+}
+
+.presence-closed {
+    animation: animate-out 2s linear forwards;
+    animation-duration: 2s;
+}
+
+@keyframes animate-in {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes animate-out {
+    to {
+        opacity: 0;
+    }
+    from {
+        opacity: 1;
+    }
+}
